@@ -1,0 +1,10 @@
+# Core dependencies
+# (No required dependencies for basic functionality)
+
+# Optional dependencies
+pyyaml>=5.4.1; python_version >= "3.7"
+
+# Development dependencies
+pytest>=6.0.0
+pytest-cov>=2.10.0
+
